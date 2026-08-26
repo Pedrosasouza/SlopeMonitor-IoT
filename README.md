@@ -21,12 +21,11 @@ O **SlopeMonitor** é uma solução completa de engenharia de software e IoT vol
 
 O sistema integra sensores físicos de inclinação/movimento, um middleware de eventos e um aplicativo mobile iOS nativo desenvolvido em **SwiftUI com integração de Mapas (MapKit)** e sistema de alertas em tempo real.
 
-### 🌟 Destaques 
+### 🌟 Diferenciais Técnicos
 
-- **Arquitetura End-to-End**: Integração completa entre camada de hardware (Embedded C++), barramento/gateway (Node-RED/JSON) e camada de apresentação mobile (SwiftUI/iOS).
-- **Mobile Moderno**: Aplicativo iOS utilizando arquitetura MVVM, SwiftUI reativo, MapKit para geolocalização dos sensores e central de notificações de risco.
-- **Impacto Social & ESG**: Tecnologia aplicada à segurança pública e mitigação de desastres naturais.
-- **Hackathon & Entrega Ágil**: Concebido, prototipado e entregue dentro do ecossistema HackaTruck.
+- **Arquitetura End-to-End**: Integração completa entre hardware (C++ embarcado), gateway de telemetria (Node-RED) e app mobile nativo (SwiftUI).
+- **Mobile Moderno**: Arquitetura MVVM, componentes reativos em SwiftUI e integração com MapKit para geolocalização dos pontos de monitoramento.
+- **Solução de Impacto**: Sistema focado em segurança e prevenção de desastres através de alertas em tempo real.
 
 ---
 
