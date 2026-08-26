@@ -1,11 +1,12 @@
-<h1 align="center">⛰️ SlopeMonitor — HackaTruck</h1>
+<h1 align="center">⛰️ SlopeMonitor — HackaTruck (IoT & Mobile)</h1>
 
 <p align="center">
-  Sistema IoT para monitoramento de encostas em tempo real, desenvolvido durante o programa HackaTruck.
+  Sistema IoT completo para monitoramento em tempo real de encostas e prevenção de deslizamentos.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Swift-iOS_App-F05138?style=flat-square&logo=swift&logoColor=white" />
+  <img src="https://img.shields.io/badge/SwiftUI-iOS_App-F05138?style=flat-square&logo=swift&logoColor=white" />
+  <img src="https://img.shields.io/badge/MapKit-Geolocation-007AFF?style=flat-square&logo=apple&logoColor=white" />
   <img src="https://img.shields.io/badge/Arduino-Firmware-00979D?style=flat-square&logo=arduino&logoColor=white" />
   <img src="https://img.shields.io/badge/Node--RED-Middleware-8F0000?style=flat-square&logo=nodered&logoColor=white" />
   <img src="https://img.shields.io/badge/IoT-Sensores-555?style=flat-square" />
@@ -16,113 +17,102 @@
 
 ## 💡 Sobre o Projeto
 
-O **SlopeMonitor** é um sistema completo de monitoramento de encostas e taludes, desenvolvido durante o programa **HackaTruck** (parceria Apple, IBM e Instituto Eldorado). O projeto combina hardware (sensores IoT), middleware (Node-RED) e aplicativo mobile (iOS/Swift) para detectar e alertar sobre riscos de deslizamento em tempo real.
+O **SlopeMonitor** é uma solução completa de engenharia de software e IoT voltada ao monitoramento contínuo de encostas e taludes em áreas de risco geológico, desenvolvido durante o programa de capacitação tecnológica **HackaTruck** (parceria Apple, IBM e Instituto Eldorado).
 
-### Por que este projeto é relevante?
+O sistema integra sensores físicos de inclinação/movimento, um middleware de eventos e um aplicativo mobile iOS nativo desenvolvido em **SwiftUI com integração de Mapas (MapKit)** e sistema de alertas em tempo real.
 
-- **Impacto social** — prevenção de desastres naturais em áreas de risco
-- **Arquitetura IoT completa** — do sensor físico ao app na mão do usuário
-- **3 camadas integradas** — firmware + gateway + mobile app
-- Desenvolvido em **hackathon** — demonstra trabalho em equipe e entrega sob pressão
-- Programa **HackaTruck** — iniciativa reconhecida nacionalmente pela Apple e IBM
+### 🌟 Destaques para Recrutadores & Engenharia
+
+- **Arquitetura End-to-End**: Integração completa entre camada de hardware (Embedded C++), barramento/gateway (Node-RED/JSON) e camada de apresentação mobile (SwiftUI/iOS).
+- **Mobile Moderno**: Aplicativo iOS utilizando arquitetura MVVM, SwiftUI reativo, MapKit para geolocalização dos sensores e central de notificações de risco.
+- **Impacto Social & ESG**: Tecnologia aplicada à segurança pública e mitigação de desastres naturais.
+- **Hackathon & Entrega Ágil**: Concebido, prototipado e entregue dentro do ecossistema HackaTruck.
 
 ---
 
-## ⚙️ Arquitetura
-
-O sistema é composto por três camadas que se comunicam em tempo real:
+## ⚙️ Arquitetura do Sistema
 
 ```mermaid
 flowchart LR
-    subgraph Hardware
-        A[Sensor de Inclinação] --> B[Arduino/ESP]
+    subgraph Hardware ["📡 Camada de Aquisição (IoT)"]
+        A[Sensores de Inclinação] --> B[Microcontrolador / Firmware C++]
     end
-    subgraph Middleware
-        B -->|Dados via rede| C[Node-RED Gateway]
-        C --> D[Processamento e Regras]
+    subgraph Gateway ["🔄 Camada de Middleware"]
+        B -->|Transmissão de Telemetria| C[Node-RED Gateway]
+        C --> D[Processamento de Regras & Limiares]
     end
-    subgraph Mobile
-        D -->|API/MQTT| E[App iOS - Swift]
-        E --> F[Dashboard + Alertas]
+    subgraph Mobile ["📱 Camada de Apresentação (iOS)"]
+        D -->|API / WebSocket / MQTT| E[SlopeMonitor iOS App]
+        E --> F[Dashboard de Sensores & Alertas MapKit]
     end
 ```
-
-| Camada | Tecnologia | Responsabilidade |
-|:-------|:-----------|:-----------------|
-| **Firmware** | Arduino (C/C++) | Leitura de sensores e envio de dados |
-| **Gateway** | Node-RED (JSON flows) | Roteamento, processamento e regras de alerta |
-| **App Mobile** | Swift / Xcode (iOS) | Visualização dos dados e notificações ao usuário |
 
 ---
 
-## 🏗️ Estrutura do Projeto
+## 🏗️ Estrutura do Repositório
 
-```
-HackaTruck/
-├── firmware/
-│   └── firmware_slope_monitor.ino    # Código do microcontrolador
-├── gateway-middleware/
-│   ├── node-red_slope-monitor.json   # Flow principal do Node-RED
-│   └── slope_monitor.json            # Configuração do monitor
-├── BrunoAPP/
-│   ├── BrunoAPP.xcodeproj/           # Projeto Xcode
-│   └── BrunoAPP/                     # Código-fonte Swift do app iOS
+```text
+SlopeMonitor-IoT/
+├── ios-app/                   # Aplicativo Mobile iOS em SwiftUI
+│   ├── BrunoAPP.xcodeproj/    # Configuração e build do projeto Xcode
+│   └── BrunoAPP/              # Código-fonte Swift (MVVM)
+│       ├── ContentView.swift      # Estrutura de navegação principal
+│       ├── MapView.swift          # Visualização geográfica (MapKit)
+│       ├── SensorView.swift       # Dashboard e status dos sensores
+│       ├── NotificationView.swift # Histórico e alertas de risco
+│       ├── LoginView.swift        # Autenticação de usuários/operadores
+│       └── ViewModel.swift        # Gerenciamento de estado e regras de UI
+├── firmware/                  # Código embarcado do hardware
+│   └── firmware_slope_monitor.ino # Leitura e envio de dados telemétricos
+├── gateway-middleware/        # Integração e orquestração de dados
+│   ├── node-red_slope-monitor.json # Fluxos de processamento no Node-RED
+│   └── slope_monitor.json          # Configurações do monitor
 └── README.md
 ```
 
 ---
 
-## 🚀 Componentes
+## 🚀 Componentes Técnicos
 
-### 📡 Firmware (Arduino)
-Código embarcado que roda no microcontrolador, responsável por:
-- Leitura contínua dos sensores de inclinação/movimento
-- Transmissão de dados para o gateway via rede
+### 1. 📱 Aplicativo Mobile (`/ios-app`)
+- Desenvolvido nativamente para iOS com **SwiftUI**.
+- **MapKit**: Mapeamento interativo para localização espacial dos sensores em encostas.
+- **Gerenciamento de Estado**: Padrão MVVM com ViewModels reativos para atualização em tempo real das métricas de inclinação.
+- **Sistema de Notificações**: Alertas visuais e pop-ups configurados para limiares críticos de segurança.
 
-### 🔄 Gateway Middleware (Node-RED)
-Camada intermediária que:
-- Recebe dados dos sensores em tempo real
-- Aplica regras de processamento e limiares de alerta
-- Encaminha informações para o app mobile
+### 2. 🔄 Gateway & Middleware (`/gateway-middleware`)
+- Fluxos construídos com **Node-RED** para ingestão e transformação contínua de telemetria.
+- Roteamento de eventos e despacho de mensagens para a camada consumidora.
 
-### 📱 App iOS (Swift)
-Aplicativo mobile que:
-- Exibe dashboard com dados das encostas monitoradas
-- Envia alertas e notificações de risco
-- Interface intuitiva para visualização em tempo real
+### 3. 📡 Firmware Embarcado (`/firmware`)
+- Implementação em **C/C++ (Arduino framework)** para leitura contínua de sensores analógicos/digitais de inclinação.
+- Tratamento básico de sinal e empacotamento de dados para envio ao gateway.
 
 ---
 
-## 🛠️ Tecnologias Utilizadas
+## 🛠️ Tecnologias e Ferramentas
 
-- **Swift** — App iOS nativo
-- **Xcode** — IDE de desenvolvimento Apple
-- **Arduino (C/C++)** — Firmware do microcontrolador
-- **Node-RED** — Plataforma de automação e integração IoT
-- **Sensores IoT** — Acelerômetro / sensor de inclinação
-
----
-
-## 📚 Aprendizados
-
-- Desenvolvimento de **aplicações IoT end-to-end** (hardware → middleware → mobile)
-- Programação **iOS nativa** com Swift e Xcode
-- Desenvolvimento de **firmware embarcado** para microcontroladores
-- Integração de sistemas com **Node-RED** como gateway
-- Trabalho em equipe em ambiente de **hackathon** com prazo curto
-- Exposição ao ecossistema **Apple/IBM** no programa HackaTruck
+| Domínio | Tecnologias |
+| :--- | :--- |
+| **Mobile** | Swift, SwiftUI, MapKit, Xcode |
+| **IoT & Firmware** | C/C++, Arduino IDE, Sensores de Inclinação/Acelerômetro |
+| **Middleware & Dados** | Node-RED, JSON, REST/MQTT protocols |
+| **Metodologia** | Design Thinking, Prototipagem Rápida, Git/GitHub |
 
 ---
 
-## 👥 Contexto
+## 📚 Competências e Aprendizados
 
-Projeto desenvolvido durante o **HackaTruck MakerSpace** — programa itinerante de capacitação em tecnologia promovido pelo Instituto Eldorado em parceria com Apple e IBM. O programa percorre universidades brasileiras levando um laboratório móvel para ensino de desenvolvimento iOS, IoT e cloud computing.
+- Desenvolvimento nativo Apple com boas práticas de **SwiftUI** e componentes de mapas.
+- Arquitetura de sistemas distribuídos voltados para **Internet das Coisas (IoT)**.
+- Tratamento e orquestração de dados de telemetria em tempo real com **Node-RED**.
+- Trabalho em equipe multidisciplinar sob prazo competitivo de hackathon.
 
 ---
 
-## 📝 Licença
+## 👥 Sobre o HackaTruck MakerSpace
 
-Este projeto é de uso acadêmico e pessoal.
+O **HackaTruck** é um projeto itinerante de capacitação prática em tecnologias disruptivas mantido pelo **Instituto de Pesquisas Eldorado** em parceria com a **Apple** e **IBM**, focado no desenvolvimento de software móvel (iOS), computação em nuvem e IoT em universidades de excelência no Brasil.
 
 ---
 
