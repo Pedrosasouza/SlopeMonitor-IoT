@@ -11,7 +11,7 @@
 		3F69A9E129D3616C00543F5A /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F69A9E029D3616C00543F5A /* LoginView.swift */; };
 		3F69A9E329D3618900543F5A /* SubUserView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F69A9E229D3618900543F5A /* SubUserView.swift */; };
 		3F69A9E529D3625900543F5A /* RecoveryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F69A9E429D3625900543F5A /* RecoveryView.swift */; };
-		3FA638B329C4D704008013FA /* BrunoAPPApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FA638B229C4D704008013FA /* BrunoAPPApp.swift */; };
+		3FA638B329C4D704008013FA /* SlopeMonitorApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FA638B229C4D704008013FA /* SlopeMonitorApp.swift */; };
 		3FA638B529C4D704008013FA /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FA638B429C4D704008013FA /* ContentView.swift */; };
 		3FA638B729C4D705008013FA /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3FA638B629C4D705008013FA /* Assets.xcassets */; };
 		3FA638BA29C4D705008013FA /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3FA638B929C4D705008013FA /* Preview Assets.xcassets */; };
@@ -31,8 +31,8 @@
 		3F69A9E029D3616C00543F5A /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
 		3F69A9E229D3618900543F5A /* SubUserView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubUserView.swift; sourceTree = "<group>"; };
 		3F69A9E429D3625900543F5A /* RecoveryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecoveryView.swift; sourceTree = "<group>"; };
-		3FA638AF29C4D704008013FA /* BrunoAPP.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BrunoAPP.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		3FA638B229C4D704008013FA /* BrunoAPPApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrunoAPPApp.swift; sourceTree = "<group>"; };
+		3FA638AF29C4D704008013FA /* SlopeMonitor.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SlopeMonitor.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3FA638B229C4D704008013FA /* SlopeMonitorApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SlopeMonitorApp.swift; sourceTree = "<group>"; };
 		3FA638B429C4D704008013FA /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		3FA638B629C4D705008013FA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		3FA638B929C4D705008013FA /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
@@ -61,7 +61,7 @@
 		3FA638A629C4D704008013FA = {
 			isa = PBXGroup;
 			children = (
-				3FA638B129C4D704008013FA /* BrunoAPP */,
+				3FA638B129C4D704008013FA /* SlopeMonitor */,
 				3FA638B029C4D704008013FA /* Products */,
 			);
 			sourceTree = "<group>";
@@ -69,15 +69,15 @@
 		3FA638B029C4D704008013FA /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				3FA638AF29C4D704008013FA /* BrunoAPP.app */,
+				3FA638AF29C4D704008013FA /* SlopeMonitor.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
 		};
-		3FA638B129C4D704008013FA /* BrunoAPP */ = {
+		3FA638B129C4D704008013FA /* SlopeMonitor */ = {
 			isa = PBXGroup;
 			children = (
-				3FA638B229C4D704008013FA /* BrunoAPPApp.swift */,
+				3FA638B229C4D704008013FA /* SlopeMonitorApp.swift */,
 				3FA638B429C4D704008013FA /* ContentView.swift */,
 				3FA638B629C4D705008013FA /* Assets.xcassets */,
 				3FA638B829C4D705008013FA /* Preview Content */,
@@ -95,7 +95,7 @@
 				FCC63CBE29D4C80C00B5F8EB /* TestView.swift */,
 				FC5076B029D623B30063EC58 /* NotificationModel.swift */,
 			);
-			path = BrunoAPP;
+			path = SlopeMonitor;
 			sourceTree = "<group>";
 		};
 		3FA638B829C4D705008013FA /* Preview Content */ = {
@@ -109,9 +109,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		3FA638AE29C4D704008013FA /* BrunoAPP */ = {
+		3FA638AE29C4D704008013FA /* SlopeMonitor */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 3FA638BD29C4D705008013FA /* Build configuration list for PBXNativeTarget "BrunoAPP" */;
+			buildConfigurationList = 3FA638BD29C4D705008013FA /* Build configuration list for PBXNativeTarget "SlopeMonitor" */;
 			buildPhases = (
 				3FA638AB29C4D704008013FA /* Sources */,
 				3FA638AC29C4D704008013FA /* Frameworks */,
@@ -121,9 +121,9 @@
 			);
 			dependencies = (
 			);
-			name = BrunoAPP;
-			productName = BrunoAPP;
-			productReference = 3FA638AF29C4D704008013FA /* BrunoAPP.app */;
+			name = SlopeMonitor;
+			productName = SlopeMonitor;
+			productReference = 3FA638AF29C4D704008013FA /* SlopeMonitor.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -141,7 +141,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 3FA638AA29C4D704008013FA /* Build configuration list for PBXProject "BrunoAPP" */;
+			buildConfigurationList = 3FA638AA29C4D704008013FA /* Build configuration list for PBXProject "SlopeMonitor" */;
 			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -154,7 +154,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				3FA638AE29C4D704008013FA /* BrunoAPP */,
+				3FA638AE29C4D704008013FA /* SlopeMonitor */,
 			);
 		};
 /* End PBXProject section */
@@ -187,7 +187,7 @@
 				FCC63CBD29D4C20500B5F8EB /* ViewModel.swift in Sources */,
 				3F69A9E529D3625900543F5A /* RecoveryView.swift in Sources */,
 				3FA6393E29D1FF30008013FA /* SensorSubView.swift in Sources */,
-				3FA638B329C4D704008013FA /* BrunoAPPApp.swift in Sources */,
+				3FA638B329C4D704008013FA /* SlopeMonitorApp.swift in Sources */,
 				3FA706BD29D4A9D000B79DB6 /* PopupView.swift in Sources */,
 				3F69A9E129D3616C00543F5A /* LoginView.swift in Sources */,
 				3FA638C529C4DB59008013FA /* NotificationView.swift in Sources */,
@@ -318,7 +318,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_ASSET_PATHS = "\"BrunoAPP/Preview Content\"";
+				DEVELOPMENT_ASSET_PATHS = "\"SlopeMonitor/Preview Content\"";
 				DEVELOPMENT_TEAM = 8628TXF675;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
@@ -332,7 +332,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.br.hackatruck.brunoMoreira.BrunoAPP;
+				PRODUCT_BUNDLE_IDENTIFIER = com.br.hackatruck.SlopeMonitor;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -347,7 +347,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_ASSET_PATHS = "\"BrunoAPP/Preview Content\"";
+				DEVELOPMENT_ASSET_PATHS = "\"SlopeMonitor/Preview Content\"";
 				DEVELOPMENT_TEAM = 8628TXF675;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
@@ -361,7 +361,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.br.hackatruck.brunoMoreira.BrunoAPP;
+				PRODUCT_BUNDLE_IDENTIFIER = com.br.hackatruck.SlopeMonitor;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -372,7 +372,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		3FA638AA29C4D704008013FA /* Build configuration list for PBXProject "BrunoAPP" */ = {
+		3FA638AA29C4D704008013FA /* Build configuration list for PBXProject "SlopeMonitor" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				3FA638BB29C4D705008013FA /* Debug */,
@@ -381,7 +381,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		3FA638BD29C4D705008013FA /* Build configuration list for PBXNativeTarget "BrunoAPP" */ = {
+		3FA638BD29C4D705008013FA /* Build configuration list for PBXNativeTarget "SlopeMonitor" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				3FA638BE29C4D705008013FA /* Debug */,

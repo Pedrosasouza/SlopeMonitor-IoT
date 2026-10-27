@@ -1,6 +1,6 @@
 //
 //  ViewModel.swift
-//  BrunoAPP
+//  SlopeMonitor
 //
 //  Created by Student11 on 29/03/23.
 //

@@ -1,6 +1,6 @@
 //
 //  SensorSubView.swift
-//  BrunoAPP
+//  SlopeMonitor
 //
 //  Created by Student on 27/03/23.
 //

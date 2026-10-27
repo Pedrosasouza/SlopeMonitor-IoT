@@ -53,8 +53,9 @@ flowchart LR
 ```text
 SlopeMonitor-IoT/
 ├── ios-app/                   # Aplicativo Mobile iOS em SwiftUI
-│   ├── BrunoAPP.xcodeproj/    # Configuração e build do projeto Xcode
-│   └── BrunoAPP/              # Código-fonte Swift (MVVM)
+│   ├── SlopeMonitor.xcodeproj/ # Configuração e build do projeto Xcode
+│   └── SlopeMonitor/          # Código-fonte Swift (MVVM)
+│       ├── SlopeMonitorApp.swift  # Ponto de entrada do app (App lifecycle)
 │       ├── ContentView.swift      # Estrutura de navegação principal
 │       ├── MapView.swift          # Visualização geográfica (MapKit)
 │       ├── SensorView.swift       # Dashboard e status dos sensores
