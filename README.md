@@ -1,4 +1,4 @@
-<h1 align="center">⛰️ SlopeMonitor — HackaTruck (IoT & Mobile)</h1>
+<h1 align="center">⛰️ SlopeMonitor - HackaTruck (IoT & Mobile)</h1>
 
 <p align="center">
   Sistema IoT completo para monitoramento em tempo real de encostas e prevenção de deslizamentos.
